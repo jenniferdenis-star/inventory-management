@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,6 +113,17 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet.',
+      loadError: 'Failed to load submitted orders',
+      submittedAt: 'Submitted',
+      leadTime: 'Lead Time',
+      days: '{count} days',
+      status: {
+        submitted: 'Submitted'
+      }
+    },
     table: {
       orderNumber: 'Order Number',
       orderId: 'Order ID',
@@ -126,6 +138,45 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Get budget-based restocking recommendations and place a restocking order',
+    budget: 'Budget',
+    budgetSlider: 'Restocking budget',
+    fullRestockCost: 'Full restock cost',
+    recommendedTotal: 'Recommended Total',
+    remaining: 'Remaining Budget',
+    leadTime: 'Order Lead Time',
+    days: '{count} days',
+    recommendedItems: 'Recommended Items',
+    updating: 'Updating recommendations...',
+    noItems: 'No items can be restocked with this budget. Increase the budget to see recommendations.',
+    partial: 'Partial',
+    partialHint: 'Fewer units than the shortfall (budget limit)',
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing order...',
+    loadError: 'Failed to load restocking recommendations',
+    orderError: 'Failed to place order',
+    orderPlaced: 'Order placed',
+    orderNumber: 'Order number',
+    orderTotal: 'Total',
+    expectedDelivery: 'Expected delivery',
+    viewOrders: 'View in Orders',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      forecast: 'Forecast',
+      onHand: 'On Hand',
+      shortfall: 'Shortfall',
+      recommendedQty: 'Recommended Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
     }
   },
 
